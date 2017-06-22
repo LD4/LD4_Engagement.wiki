@@ -1,4 +1,4 @@
-Read more about how to use this template or general recommendations for community engagement here: [Getting Started with this Template](LD4-Community-Engagement-Group-Project-Template:-Getting-Started.md)
+Read more about how to use this template or general recommendations for community engagement here: [Getting Started with this Template](https://github.com/LD4/LD4_Engagement/wiki/LD4-Community-Engagement-Group-Project-Template:-Getting-Started)
 
 ---
 
