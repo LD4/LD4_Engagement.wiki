@@ -78,6 +78,7 @@ Once you have this planning proposal together, here are some items you need to d
 - Create GitHub repository in the LD4 Organization for this work (or request one be created for you and conveners are added as repository admins);
 - Give your GitHub workspace a README.md, WORKPLAN.md & CONTRIBUTING.md (use this proposal and our starter template repository to help fill this in);
 - Email LD4-discuss, LD4-partners, and other appropriate external lists for requests for participation;
+- Confirm that the group / project's name, contacts, description, and workspace link have been added to the appropriate space on the LD4 website;
 - Create doodle poll for kick off meeting (even if you don't have regular calls, a kick-off can be helpful for getting a lot of group decisions made for getting work started);
 - Add above folks to communication channels & workspaces:
     - GitHub repository team;
