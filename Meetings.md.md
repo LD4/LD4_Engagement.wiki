@@ -10,8 +10,7 @@ Every 2 weeks on [Day TBD] at [Time TBD - including timezone information]
 
 - [Group / Project Kick-off Meeting](2017-05-22.md)
 - [Monday, 19 June 2017, 16:00:00 UTC (GMT)-16:30:00 UTC (GMT)](2017-06-19.md)
-- [Monday, 3 July 2017, 16:00:00 UTC (GMT)-16:30:00 UTC (GMT)](2017-07-03.md)
-... enter dates for a few months ahead or link to a calendar / calendar invite
+- ... enter dates for a few months ahead or link to a calendar / calendar invite
 
 ## Call Information (using XYZ call service)
 
