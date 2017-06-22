@@ -1,3 +1,7 @@
+Read more about how to use this template or general recommendations for community engagement here: [Getting Started with this Template](getting_started.md)
+
+---
+
 # Working Group or Project Name
 
 If worthwhile, including a short note about what is kept in this wiki (meeting notes, static outputs, for example) as opposed to the repository / in the GitHub Flow can be helpful.
