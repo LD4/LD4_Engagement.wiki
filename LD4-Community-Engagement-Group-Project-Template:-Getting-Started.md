@@ -91,7 +91,7 @@ Some email templates for the above steps are below; feel free to use (or not):
  
 Hi all-
  
-Thank you for volunteering to take part in a LD4 Community Working Group on Reconciliation. 
+Thank you for volunteering to take part in a LD4 Community Working Group on [Topic]. 
  
 To get this working group started, we have a few action items for you:
 - Please review & note anything you’d like to add/edit the scoping documents we’ve started in this GitHub repository: https://github.com/ld4/[enter your repo]
