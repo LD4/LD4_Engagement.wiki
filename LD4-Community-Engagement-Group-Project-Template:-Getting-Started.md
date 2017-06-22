@@ -1,113 +1,121 @@
-# Group Name
-### Planning Doc, Week of 1 May 2017
-### Doc’s Audience: Conveners + Steven (Convener of another LD4 Community Group)
+# Group / Project Name
+* Planning Doc, Week of [*Enter Date for Planning*]
+* Doc’s Audience: Conveners [*Clarify who will see / take part in this planning document*]
 
-## Conveners: 
-* Arwen Hutt / ahutt@ucsd.edu
-* Christina Harlow / cmharlow@stanford.edu
+## Group / Project Conveners: 
+* Name / contact (email, github username, etc.)
 
-##Scope: 
-(confirm at kick off call)
+*You should have at least 1, but preferably 2, conveners or leaders for any project or group. Neither needs to be a LD4 Partner, but having at least 1 LD4 Partner convener is strongly recommended. If that is not possible, you should have a LD4 Partner who agrees to be the contact for the group to LD4 Partners.*
 
-This LD4 Community group is an effort to: 
-* generate a shared understanding of what reconciliation work entails, including use cases and user stories;
-* build collaboration for existing or emerging reconciliation tool development;
-* and outline pragmatic solutions including matching algorithms, workflows, tools, and functional requirements for Cultural Heritage/GLAM+ resource metadata reconciliation.
+## Scope: 
 
-Metadata here is used in an expansive way to cover not only traditional bibliographic metadata, but also descriptions for emerging resource types & metadata domains (rights, administrative, structural, etc.) as applicable to the group’s efforts.
- 
-Nota bene: Reconciliation here is meant broadly and includes:
-* Reconciliation (in specific sense): entity/URI to entity/URI
-* Entity resolution: string to entity/URI (what most people are thinking about, it appears)
-* Lexicalization: entity/URI to string (i.e. getting a label)
+### Short Scope Description
+
+*Propose a preliminary scope for the group, which can be refined or confirmed with the full group if needed at a kick-off meeting. A scope should include not just what you will cover, but also what you will _not_ cover. Scopes are important for situating facilitators and setting expectations within and around this project/group. You might include a section like the following:*
+
+This project / group is an effort to: 
+* motivating use case, goal, or need 1;
+* motivating use case, goal, or need 2;
+* ...
+
+### Proposed Work / Project Questions
+
+*Clarify and list use cases, goals, identified work areas, or questions above to help focus the work areas in your defined scope. This can help with then generating a work plan.*
+
+### Starting Definitions
+
+*You might also choose to include some definitions you may want to clarify for your group or project here. Working across projects, domains, and areas of expertise/practice, we will have divergent understandings of terms. Being explicit about this allows up-front and inclusive discussion and decisions on these terms, so work can progress. An example:*
+
+`Metadata` here is used in an expansive way to cover not only traditional bibliographic metadata, but also descriptions for emerging resource types & metadata domains (rights, administrative, structural, etc.) as applicable to the group’s efforts.
+
+### Motivating Work Scope Needs
+
+*You might also choose to include some indication of why this group or project formed or the source for the project - motivating use cases, feedback on a project or at an event, etc. This can be a helpful clarification of scope and motivations to keep proposed work on track to the surfaced needs. An example:*
  
 The above is generated from LD4 Community Meeting Feedback, which included the following points:
-...
+* ...
+* ...
 
 ## Desired Outputs: 
-Some ideas mentioned listed below, to be further developed at the kick off call:
-* List of existing reconciliation tools & a comparison of them
-* Identify common reconciliation use cases
-* Develop flexible (modular perhaps?) abstract workflow models for use cases
-* Create functional requirements for shared workflow components 
-* Set of leveled (i.e. simplest to complex) reconciliation and matching algorithms for common reconciliation cases & data types (i.e. going from label look-ups based off various string matching algorithms to contextual data matching based off of string and other data type matching algorithms for multiple fields attached to a resource)
-* Work on light-weight tools for certain needs listed above to make proof of concepts or support intermediate work & review
-* (Meta) Model for LD4 / Other blackbox LODLAM efforts in community engagement & work
 
-...
+*list your proposed outputs or artifacts for this group here. Being clear on what you're working on will help the work progress and avoid frustrations. These can be reviewed and approved by the project's members or working group via a pull request review period, through discussion on an issue, or at a meeting/call.*
+
 ## Timeframe: 
-Conveners setup: Work through this doc, decide on our action items, have call for participation ready by end of this week 
 
-Full Group: TBD (aim for shorter timeframe with smaller deliverables for more impact and feeling of accomplishment)
+**Conveners setup:** *Work through this doc, decide on our action items, have call for participation ready by [enter date when you want to gather participants in your ready working space and communication channel(s).*
 
-For group outputs: Focus on smaller deliverables with shorter timeframes (< 3 months), as well as parallel work to cover a few different areas of work at the same time. We will start planning these at the kick-off meeting.
+**Group Outputs:** *Enter your proposed timeframe for work outputs. Focus on smaller deliverables with shorter timeframes (< 3 months), as well as parallel work to cover a few different areas of work at the same time. Shorter timeframes on smaller outputs allow us to avoid frustration at lack of output.*
 
-For larger group planning: Plan on an assessment at 1 year (or earlier if things seem to not be working). The 1 year mark is a time to rotate convenors, choose new meeting times, refresh the goals, disband, morph, etc.
+**Group Planning:** *Plan on an assessment at 1 year (or earlier if things seem to not be working). The 1 year mark is a time to rotate conveners, choose new meeting times, refresh the goals, disband, morph, etc.*
 
 ## Workspace:
 
-GitHub repository in LD4 (or other) space with all collaborators added as contributors. Allows us to use repository for versioned outputs, wiki for meeting notes and public reports, GitHub Projects for project management tracker, Issues for discussion threads & communication
-https://github.com/ld4p/ld4-community-recon/ Christina (@cmh2166, cmharlow@stanford.edu can add you to the repository)
+*Decide on your primary workspace. If you're here, it will probably be like the following:*
+
+* GitHub repository in LD4 Organization space all collaborators added as contributors to our project GitHub Organization team. GitHub as our workspace allows us to use repository for versioned outputs, wiki for meeting notes and public reports, GitHub Projects for project management tracker, and Issues for discussion threads & communication.
+
+Contact this person to be added to the repository: *add if a different contact from the conveners*
 
 ## Communication: 
-(confirm at kick off call)
-Regular, short (30 minute) calls (bi-weekly, depending on work) for updates on work
 
-### Work / Chat spaces:
-* Github Issues for work-specific discussions or questions https://github.com/ld4p/ld4-community-recon/issues 
-* Github Projects for project management: https://github.com/LD4P/ld4-community-recon/projects 
-* Slack Channel for informal discussion: Use the ld4all-community channel for time being. Move to a unified & open LD4 Slack when it is available.
-* Email list for meeting reminders, notes, and decisions. Ask at kick-off if we want an email list or just a list of emails.
+*Decide how you want to communicate with your project team or working group. Some options are included below - you can use multiple, but if you do, make sure to indicate what is the primary channel:*
+
+- Regular calls (monthly or biweekly frequency, 30 minutes - 1 hour)
+- Github Issues for discussions, questions, feedback, etc.
+- Github Projects for project management (puts issues into columns for tracking work)
+- Slack Channel for informal discussion (the LD4 Slack is available)
+- Email list for meeting reminders, notes, and discussions of decisions. Do not use an email list for one off announcements only if possible - re-use LD4-discuss Google Group or another existing space, and use GitHub to handle work communication.
 
 ## Collaborators: 
-(Open to anyone, but preference for folks with ability to collaborate now over many lurkers)
-* ...
+
+*Indicate who can take part in this working group or project, and list people who have already expressed interest. You might also mention where you will solicit for participants if there are particular domains you wish to focus on / bring into the LD4 Community.*
 
 ## Next Steps:
-Work through this doc, decide on our action items, have call for participation ready by end of this week
-As parts above get decided, fill this portion out and queue work for group logistics set up
-Upon workspace + public doc re: logistics done
-Create GitHub repository for this work
-Give GitHub workspace a README.md & CONTRIBUTING.md
-Fill out Contributing.md
-email LD4 Community Meeting list for requests for participation
-Write email to send out to participants
-Write email to send out to LD4 Community Meeting List
-Create doodle poll for kick off meeting & ongoing meeting time (frequency to be decided)
-Add above folks to
-selected workspace: GitHub
-selected communication channel(s)
+
+Once you have this planning proposal together, here are some items you need to do next (not all will be applicable to everyone):
+
+- email LD4-discuss and LD4-partners to share the propose, request feedback, and get approval for moving forward;
+- Create GitHub repository in the LD4 Organization for this work (or request one be created for you and conveners are added as repository admins);
+- Give your GitHub workspace a README.md, WORKPLAN.md & CONTRIBUTING.md (use this proposal and our starter template repository to help fill this in);
+- Email LD4-discuss, LD4-partners, and other appropriate external lists for requests for participation;
+- Create doodle poll for kick off meeting (even if you don't have regular calls, a kick-off can be helpful for getting a lot of group decisions made for getting work started);
+- Add above folks to communication channels & workspaces:
+    - GitHub repository team;
+    - LD4 Slack;
+    - ...
+
+Some email templates for the above steps are below; feel free to use (or not):
  
-## Email to Participants
+### Email to Confirmed Participants
  
 Hi all-
  
-Thank you for volunteering to take part in a LD4 (LD4L Labs, LD4P, and LD4L) Community Working Group on Reconciliation. 
+Thank you for volunteering to take part in a LD4 Community Working Group on Reconciliation. 
  
 To get this working group started, we have a few action items for you:
-Please review & note anything you’d like to add/edit the scoping documents we’ve started in this GitHub repository: https://github.com/ld4p/ld4-community-recon/
-Add your name, email & GitHub handle to the Participants section of the README.md via a Pull Request or GitHub Issue. Alternatively, you can email that information to the conveners and we’ll add it. We’ll use that for future communications and setting you up with permissions to the Working Space. https://github.com/LD4P/ld4-community-recon#participants 
-Put your availability for our kick-off call, with an eye to a general time & day you’ll be free for a recurring call (frequency to be determined), in this Doodle by next Wednesday (May 10th): Doodle Link http://doodle.com/poll/dngscdz662z8cd7r 
+- Please review & note anything you’d like to add/edit the scoping documents we’ve started in this GitHub repository: https://github.com/ld4/[enter your repo]
+- Add your name, email & GitHub handle to the Participants section of the README.md via a Pull Request or GitHub Issue. Alternatively, you can email that information to the conveners and we’ll add it. We’ll use that for future communications and setting you up with permissions to the Working Space. 
+- Put your availability for our kick-off call in this Doodle by [give date]: doodle poll link (make sure timezone support is enabled)
  
-We will be in touch by next Friday, May 12th, with a kick-off meeting time and setting up your access to the Group’s working space.
+We will be in touch by next [date for kick-off date confirmation] with a kick-off meeting time and setting up your access to the Group’s working space.
  
 Thanks!
-Christina & Arwen
+[Conveners' names]
  
-## Email to LD4 Community Meeting Folks
+## Email to Mailing List of Possible Collaborators
  
 Hi all-
  
-At the end of the LD4 Community Meeting last week, we had a number of people express interest in forming a Working Group around the topic of Reconciliation. As a result, we (Christina & Arwen) have taken on convening a LD4 Community Working Group on Reconciliation. You can read more about the proposed scope and outputs here: https://github.com/ld4p/ld4-community-recon/
+We had a number of people express interest in forming a Working Group around the topic of [topic]. As a result, we (conveners' names) have taken on convening a LD4 Community Working Group on Reconciliation. You can read more about the proposed scope and outputs here: https://github.com/ld4/[your repo name]
  
-If you expressed interest in joining this work to us last week, you should have received a direct email with next steps. If not, or you’re just learning about this work and would like to join, please follow the steps listed at the end of this email.
+If you would like to join this work, or just learn more at our kick-off meeting, please follow the steps listed at the end of this email.
  
 As outputs are achieved and milestones reached, we will share periodic reports back to this mailing list.
  
 Thanks all!
-Christina & Arwen
- 
-## Getting involved action items
-Please review & note anything you’d like to add/edit the scoping documents we’ve started in this GitHub repository: https://github.com/ld4p/ld4-community-recon/
-Add your name, email & GitHub handle to the Participants section of the README.md via a Pull Request or GitHub Issue. Alternatively, you can email that information to the conveners and we’ll add it. We’ll use that for future communications and setting you up with permissions to the Working Space. https://github.com/LD4P/ld4-community-recon#participants 
-Put your availability for our kick-off call, with an eye to a general time & day you’ll be free for a recurring call (frequency to be determined), in this Doodle by next Wednesday (May 10th): Doodle Link http://doodle.com/poll/dngscdz662z8cd7r 
+[Conveners' names]
+
+to do:
+- Please review & note anything you’d like to add/edit the scoping documents we’ve started in this GitHub repository: https://github.com/ld4/[enter your repo]
+- Add your name, email & GitHub handle to the Participants section of the README.md via a Pull Request or GitHub Issue. Alternatively, you can email that information to the conveners and we’ll add it. We’ll use that for future communications and setting you up with permissions to the Working Space. 
+- Put your availability for our kick-off call in this Doodle by [give date]: doodle poll link (make sure timezone support is enabled)
