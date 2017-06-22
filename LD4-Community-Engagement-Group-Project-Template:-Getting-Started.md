@@ -86,7 +86,7 @@ Once you have this planning proposal together, here are some items you need to d
 
 Some email templates for the above steps are below; feel free to use (or not):
  
-### Email to Confirmed Participants
+#### Email to Confirmed Participants
  
 Hi all-
  
@@ -102,7 +102,7 @@ We will be in touch by next [date for kick-off date confirmation] with a kick-of
 Thanks!
 [Conveners' names]
  
-## Email to Mailing List of Possible Collaborators
+#### Email to Mailing List of Possible Collaborators
  
 Hi all-
  
